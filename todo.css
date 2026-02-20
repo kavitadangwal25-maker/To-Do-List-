@@ -1,0 +1,179 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  height: 100%;
+  overflow: hidden;
+  font-family: "Poppins", Arial, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #a1c4fd, #c2e9fb);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.todo-container {
+  background: #fff;
+  padding: 25px 30px;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  transition: transform 0.3s ease;
+  overflow-y: auto;
+  max-height: 90vh;
+}
+
+.todo-container:hover {
+  transform: scale(1.02);
+}
+
+
+h1 {
+  text-align: center;
+  color: #333;
+  font-size: 1.6rem;
+  margin-bottom: 10px;
+}
+
+
+.input-group {
+  display: flex;
+  gap: 10px;
+}
+
+#taskInput {
+  flex: 1;
+  padding: 10px 12px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  transition: border 0.3s;
+}
+
+#taskInput:focus {
+  border-color: #4caf50;
+  outline: none;
+}
+
+#addBtn {
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+  font-weight: 600;
+}
+
+#addBtn:hover {
+  background-color: #45a049;
+}
+
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  background: #f1f1f1;
+  margin-bottom: 10px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1rem;
+  transition: background 0.3s;
+  word-break: break-word;
+}
+
+li:hover {
+  background: #e8f5e9;
+}
+
+li.done {
+  text-decoration: line-through;
+  color: #777;
+  background: #dcedc8;
+}
+
+
+.delete-btn {
+  background: #ff4d4d;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  padding: 6px 10px;
+  font-size: 0.9rem;
+  transition: background 0.3s;
+}
+
+.delete-btn:hover {
+  background: #ff1a1a;
+}
+
+/* Clear All button */
+.clear-btn {
+  background-color: #f44336;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: background 0.3s;
+  width: 100%;
+}
+
+.clear-btn:hover {
+  background-color: #d32f2f;
+}
+
+/* ✅ Responsive Design */
+@media (max-width: 480px) {
+  .todo-container {
+    padding: 20px;
+    max-width: 95%;
+    max-height: 85vh;
+  }
+
+  h1 {
+    font-size: 1.3rem;
+  }
+
+  .input-group {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  #addBtn {
+    width: 100%;
+    padding: 10px;
+  }
+
+  li {
+    font-size: 0.95rem;
+    padding: 8px 10px;
+  }
+
+  .clear-btn {
+    padding: 8px;
+    font-size: 0.95rem;
+  }
+}
